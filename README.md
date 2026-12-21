@@ -2,6 +2,10 @@
 
 A small database-design project based on the **Mission Database / Become the database architect** exercise.
 
+## Reference image
+
+![Mission Database reference](docs/mission-database-reference.jpg)
+
 ## Scenario
 
 - Support agents submit bugs.
@@ -20,6 +24,7 @@ A small database-design project based on the **Mission Database / Become the dat
 
 - [Database design](docs/database-design.md)
 - [Original requirements summary](docs/source-notes-fa.md)
+- [Reference image](docs/mission-database-reference.jpg)
 - [PostgreSQL schema](schema.sql)
 
 ## Core model
