@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="846" viewBox="0 0 1516 846">
+  <rect width="1516" height="846" fill="#ffffff"/>
+  <text x="54" y="62" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#2aa67d">MISSION DATABASE</text>
+  <text x="54" y="136" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" fill="#111111">Become the database architect</text>
+  <line x1="42" y1="196" x2="1480" y2="196" stroke="#d8d8d8" stroke-width="1.5"/>
+
+  <rect x="42" y="243" width="904" height="421" rx="15" fill="#e7f8f1" stroke="#40b88f" stroke-width="1.5"/>
+  <text x="88" y="302" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#2aa67d">SCENARIO</text>
+  <text x="88" y="374" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#111111">
+    <tspan x="88" dy="0">Support agents submit bugs; PMs review</tspan>
+    <tspan x="88" dy="46">them; engineers add comments.</tspan>
+  </text>
+  <text x="88" y="528" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#2aa67d">DELIVERABLE</text>
+  <text x="88" y="580" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#65727d">
+    <tspan x="88" dy="0">Define records, fields, one relationship, one validation rule, and</tspan>
+    <tspan x="88" dy="34">one permission.</tspan>
+  </text>
+
+  <rect x="988" y="243" width="492" height="193" rx="15" fill="#f3f5f7" stroke="#d1d7dc" stroke-width="1.5"/>
+  <text x="1030" y="297" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#4293ff">WIN CONDITION</text>
+  <text x="1030" y="356" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#111111">
+    <tspan x="1030" dy="0">Another team can explain what</tspan>
+    <tspan x="1030" dy="32">is stored and who may change</tspan>
+    <tspan x="1030" dy="32">it</tspan>
+  </text>
+
+  <rect x="988" y="471" width="492" height="193" rx="15" fill="#fff3cd" stroke="#e6a321" stroke-width="1.5"/>
+  <text x="1030" y="528" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#dd8d00">TIMEBOX</text>
+  <text x="1030" y="597" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" fill="#111111">20 min</text>
+
+  <text x="54" y="755" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#2aa67d">+2 clarity  |  +1 edge case  |  +1 clean handoff</text>
+  <text x="1441" y="832" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111111">40</text>
+</svg>
