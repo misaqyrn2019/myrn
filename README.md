@@ -4,7 +4,7 @@ A small database-design project based on the **Mission Database / Become the dat
 
 ## Reference image
 
-![Mission Database reference](docs/mission-database-reference.jpg)
+![Mission Database reference](docs/mission-database-reference.svg)
 
 ## Scenario
 
@@ -24,7 +24,7 @@ A small database-design project based on the **Mission Database / Become the dat
 
 - [Database design](docs/database-design.md)
 - [Original requirements summary](docs/source-notes-fa.md)
-- [Reference image](docs/mission-database-reference.jpg)
+- [Reference image](docs/mission-database-reference.svg)
 - [PostgreSQL schema](schema.sql)
 
 ## Core model
